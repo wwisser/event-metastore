@@ -14,7 +14,7 @@
     <version>0.0.1-SNAPSHOT</version>
 
     <properties>
-        <scala.version>2.13.8</scala.version>
+        <scala.version>2.13.18</scala.version>
     </properties>
 
     <dependencies>
